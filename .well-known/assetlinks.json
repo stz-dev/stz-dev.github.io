@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tj.khujanddigital.khujand_digital",
+      "sha256_cert_fingerprints": [
+        "99:02:E3:C7:79:AF:7A:4F:53:4E:1F:48:93:53:3B:E4:7F:3B:4D:60:CE:6F:F5:43:A6:9C:78:AE:60:38:04:94"
+      ]
+    }
+  }
+]
